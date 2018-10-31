@@ -1,6 +1,6 @@
 **Bài viết này sẽ giúp ích rất nhiều dành cho những bạn đã và đang quan tâm khi muốn ứng tuyển vào vị trí nhập liệu cho một doanh nghiệp nào đó hoặc thông qua [dịch vụ thuê ngoài BPO](http://mpbpo.com.vn/). Bạn không biết cần phải chuẩn bị những kiến thức nào? Trả lời ra sao trước câu hỏi hóc búa của nhà tuyển dụng và [công ty nhập dữ liệu](http://mpbpo.com.vn/nhap-lieu-va-xu-ly-du-lieu/). Và ngay phần dưới đây chúng tôi sẽ phần nào làm sáng tỏ điều đó.**
 
-`![câu hỏi nhập liệu](https://qph.fs.quoracdn.net/main-qimg-318b3588662132059853aedead4b610a)`
+`![câu hỏi nhập liệu](https://qph.fs.quoracdn.net/main-qimg-318b3588662132059853aedead4b610a)
 
 ## Những câu hỏi phỏng vấn thường gặp nhất
 
